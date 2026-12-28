@@ -1,76 +1,69 @@
-# ai-business-to-production-framework
- A practical domain-agnostic AI-powered framework for AI Innovation Leads, delivery teams, and business stakeholders to turn needs into clear, testable, and measurable solutions —  from discovery all the way to production and value tracking. 
+# AI Business-to-Production Framework
 
-
-Designed especially for:
-- Corporate/business solution AI Transformation Leads
-- Product Managers & Business Analysts
-- Cross-functional teams (Marketing, HR, Legal, Operations, etc.)
-- Consultants and internal build teams
+A practical **domain-agnostic** AI-powered framework that helps **AI Innovation Leads**, delivery teams, and business stakeholders turn needs and wish lists into clear, testable, and measurable solutions — from discovery to production and value tracking.
 
 ---
 
 ## The Problem This Solves
 
-Many AI and digital initiatives start with a wish list and end with disappointment because:
+Many AI and digital initiatives start with a wish list and end in disappointment because:
+
 - The real problem was never clearly defined
 - Assumptions were never tested
 - Success criteria and baselines were missing
-- The build team and business stakeholders understood the request differently
+- Business stakeholders and the build team understood the request differently
 
-This framework closes those gaps.
-
----
-
-## Framework Overview (10 Stages)
-
-1. **Discovery & Problem Framing**  
-   Clarify the real problem/opportunity and define success.
-
-2. **Stakeholder Engagement & Requirements**  
-   Identify who matters and capture clear requirements.
-
-3. **Solution Options & Decision Making**  
-   Explore options, surface assumptions, and make reasoned choices.
-
-4. **High-Level Design**  
-   Create a shared blueprint everyone can understand.
-
-5. **Prototyping Plan**  
-   Define what to build first and how.
-
-6. **Pilot & Testing Approach**  
-   Design a real-world test with clear success criteria.
-
-7. **Feedback Collection & Iteration**  
-   Turn user feedback into prioritized improvements.
-
-8. **Demo & Presentation**  
-   Communicate progress and value effectively.
-
-9. **Handover & Production Readiness**  
-   Prepare for real use and knowledge transfer.
-
-10. **Post-Launch Review & Continuous Improvement**  
-    Measure results against baseline and capture learnings.
+This framework is designed to close those gaps.
 
 ---
 
-## What’s Included in This Public Repo
+## Framework at a Glance
 
-- High-level description of each stage
-- Selected sample prompts (illustrative only)
-- Example workflow diagram
-- Anonymized use-case outline
-- Guidance on how the framework supports hypothesis setting, baseline measurement, and proving business value
+| Stage | Name                              | Purpose                                      |
+|-------|-----------------------------------|----------------------------------------------|
+| 1     | Discovery & Problem Framing       | Clarify the real problem and define success  |
+| 2     | Stakeholder Engagement & Requirements | Capture clear needs and priorities        |
+| 3     | Solution Options & Decision Making| Explore options and test assumptions         |
+| 4     | High-Level Design                 | Create a shared blueprint                    |
+| 5     | Prototyping Plan                  | Define what to build first                   |
+| 6     | Pilot & Testing Approach          | Design a real-world test                     |
+| 7     | Feedback Collection & Iteration   | Learn and improve                            |
+| 8     | Demo & Presentation               | Communicate progress and value                |
+| 9     | Handover & Production Readiness   | Prepare for real use                         |
+| 10    | Post-Launch Review & Improvement  | Measure results and capture learnings        |
 
-> **Note**: The complete professional pack (full prompt library, detailed templates, output formats, and worked examples) is not included in this public repository.
+→ Full stage summaries are available in [`docs/02-stage-summaries.md`](docs/02-stage-summaries.md)
 
 ---
 
-## Sample Prompt (Illustrative)
+## What’s in This Repository
 
-**Stage 1 – Problem Framing**
+- [`docs/`](docs/) — Framework overview, stage summaries, value measurement approach, and example use case
+- [`samples/`](samples/) — Illustrative prompts (Stage 1, 3, and 6)
+- [`assets/`](assets/) — Workflow diagram
+
+> **Important**: This public repository contains overview material and selected samples only.  
+> The complete professional pack (full prompt library, detailed templates, output formats, and worked examples) is **not** included here.
+
+---
+
+## Key Features of the Framework
+
+- Domain-agnostic (works across Marketing, HR, Legal, Operations, etc.)
+- Supports hypothesis setting and baseline measurement
+- Helps align business stakeholders and delivery teams
+- Designed for both non-technical and technical users
+- Focuses on proving business value, not just delivering features
+
+More details:  
+→ [How it supports value measurement](docs/03-how-it-supports-value-measurement.md)  
+→ [Example use case](docs/04-example-use-case.md)
+
+---
+
+## Sample Prompt
+
+**Stage 1 – Discovery & Problem Framing**
 
 ```text
 You are an experienced solution consultant. 
@@ -80,3 +73,17 @@ Given the following business request: [paste request]
 2. List the key assumptions currently being made.
 3. Propose 3 measurable success criteria.
 4. Suggest what baseline data should be collected before any build begins.
+More sample prompts are available in the samples/ folder.
+
+Who This Is For
+AI Innovation / Transformation Leads
+Product Managers & Business Analysts
+Delivery and solution teams
+Business stakeholders submitting requests
+Consultants working on AI or digital initiatives
+License
+See the LICENSE file for details.
+This repository is provided for demonstration and portfolio purposes only.
+
+About
+This framework is part of my work on practical AI-enabled solution delivery, with a focus on clarity, measurable value, and better alignment between business and technology teams.
