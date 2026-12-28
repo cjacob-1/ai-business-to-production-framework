@@ -74,18 +74,31 @@ Given the following business request: [paste request]
 2. List the key assumptions currently being made.
 3. Propose 3 measurable success criteria.
 4. Suggest what baseline data should be collected before any build begins.
-More sample prompts are available in the samples/ folder.
 
-Who This Is For
+---
+
+
+`##` More sample prompts are available in the samples/ folder.
+
+
+---
+
+`## Who This Is For`
 AI Innovation / Transformation Leads
 Product Managers & Business Analysts
 Delivery and solution teams
 Business stakeholders submitting requests
 Consultants working on AI or digital initiatives
-License
+
+---
+
+
+`## License`
 See the LICENSE file for details.
 This repository is provided for demonstration and portfolio purposes only.
 
-About
+---
+
+`## About`
 This framework is part of my work on practical AI-enabled solution delivery, with a focus on clarity, measurable value, and better alignment between business and technology teams.
 
