@@ -1,3 +1,4 @@
+markdown
 # AI Business-to-Production Framework
 
 A practical **domain-agnostic** AI-powered framework that helps **AI Innovation Leads**, delivery teams, and business stakeholders turn needs and wish lists into clear, testable, and measurable solutions — from discovery to production and value tracking.
@@ -87,3 +88,4 @@ This repository is provided for demonstration and portfolio purposes only.
 
 About
 This framework is part of my work on practical AI-enabled solution delivery, with a focus on clarity, measurable value, and better alignment between business and technology teams.
+
