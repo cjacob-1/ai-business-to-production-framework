@@ -64,41 +64,44 @@ More details:
 
 ## Sample Prompt
 
-**Stage 1 – Discovery & Problem Framing**
+### Stage 1 – Discovery & Problem Framing
 
 ```text
-You are an experienced solution consultant. 
+You are an experienced solution consultant.
 Given the following business request: [paste request]
 
 1. Restate the core problem in one clear sentence.
 2. List the key assumptions currently being made.
 3. Propose 3 measurable success criteria.
 4. Suggest what baseline data should be collected before any build begins.
+```
 
 ---
 
+## More Prompts
 
-`##` More sample prompts are available in the samples/ folder.
-
-
----
-
-`## Who This Is For`
-AI Innovation / Transformation Leads
-Product Managers & Business Analysts
-Delivery and solution teams
-Business stakeholders submitting requests
-Consultants working on AI or digital initiatives
+More sample prompts are available in the [samples/](./samples/) folder.
 
 ---
 
+## Who This Is For
 
-`## License`
-See the LICENSE file for details.
+- AI Innovation / Transformation Leads
+- Product Managers & Business Analysts
+- Delivery and solution teams
+- Business stakeholders submitting requests
+- Consultants working on AI or digital initiatives
+
+---
+
+## License
+
+See the [LICENSE](./LICENSE) file for details.
+
 This repository is provided for demonstration and portfolio purposes only.
 
 ---
 
-`## About`
-This framework is part of my work on practical AI-enabled solution delivery, with a focus on clarity, measurable value, and better alignment between business and technology teams.
+## About
 
+This framework is part of my work on practical AI-enabled solution delivery, with a focus on clarity, measurable value, and better alignment between business and technology teams.
